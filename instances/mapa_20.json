@@ -1,0 +1,3276 @@
+{
+  "nombre": "mapa_20",
+  "base": "B",
+  "capacidad_bateria": 70.0,
+  "nodos": [
+    {
+      "id": "B",
+      "x": 50,
+      "y": 50,
+      "tipo": "base"
+    },
+    {
+      "id": "R1",
+      "x": 15,
+      "y": 50,
+      "tipo": "recarga"
+    },
+    {
+      "id": "R2",
+      "x": 50,
+      "y": 15,
+      "tipo": "recarga"
+    },
+    {
+      "id": "R3",
+      "x": 85,
+      "y": 50,
+      "tipo": "recarga"
+    },
+    {
+      "id": "R4",
+      "x": 50,
+      "y": 85,
+      "tipo": "recarga"
+    },
+    {
+      "id": "D01",
+      "x": 13,
+      "y": 35,
+      "tipo": "destino"
+    },
+    {
+      "id": "D02",
+      "x": 64,
+      "y": 44,
+      "tipo": "destino"
+    },
+    {
+      "id": "D03",
+      "x": 90,
+      "y": 50,
+      "tipo": "destino"
+    },
+    {
+      "id": "D04",
+      "x": 26,
+      "y": 70,
+      "tipo": "destino"
+    },
+    {
+      "id": "D05",
+      "x": 5,
+      "y": 38,
+      "tipo": "destino"
+    },
+    {
+      "id": "D06",
+      "x": 86,
+      "y": 26,
+      "tipo": "destino"
+    },
+    {
+      "id": "D07",
+      "x": 20,
+      "y": 8,
+      "tipo": "destino"
+    },
+    {
+      "id": "D08",
+      "x": 65,
+      "y": 65,
+      "tipo": "destino"
+    },
+    {
+      "id": "D09",
+      "x": 71,
+      "y": 7,
+      "tipo": "destino"
+    },
+    {
+      "id": "D10",
+      "x": 48,
+      "y": 80,
+      "tipo": "destino"
+    },
+    {
+      "id": "D11",
+      "x": 87,
+      "y": 25,
+      "tipo": "destino"
+    },
+    {
+      "id": "D12",
+      "x": 93,
+      "y": 32,
+      "tipo": "destino"
+    },
+    {
+      "id": "D13",
+      "x": 15,
+      "y": 46,
+      "tipo": "destino"
+    },
+    {
+      "id": "D14",
+      "x": 74,
+      "y": 62,
+      "tipo": "destino"
+    },
+    {
+      "id": "D15",
+      "x": 77,
+      "y": 7,
+      "tipo": "destino"
+    },
+    {
+      "id": "D16",
+      "x": 83,
+      "y": 55,
+      "tipo": "destino"
+    },
+    {
+      "id": "D17",
+      "x": 44,
+      "y": 48,
+      "tipo": "destino"
+    },
+    {
+      "id": "D18",
+      "x": 51,
+      "y": 64,
+      "tipo": "destino"
+    },
+    {
+      "id": "D19",
+      "x": 6,
+      "y": 44,
+      "tipo": "destino"
+    },
+    {
+      "id": "D20",
+      "x": 42,
+      "y": 82,
+      "tipo": "destino"
+    }
+  ],
+  "aristas": [
+    {
+      "origen": "B",
+      "destino": "R1",
+      "distancia": 35.0,
+      "riesgo": 4.985,
+      "consumo": 13.397
+    },
+    {
+      "origen": "B",
+      "destino": "R2",
+      "distancia": 35.0,
+      "riesgo": 3.749,
+      "consumo": 11.226
+    },
+    {
+      "origen": "B",
+      "destino": "R3",
+      "distancia": 35.0,
+      "riesgo": 7.546,
+      "consumo": 12.916
+    },
+    {
+      "origen": "B",
+      "destino": "R4",
+      "distancia": 35.0,
+      "riesgo": 6.265,
+      "consumo": 10.557
+    },
+    {
+      "origen": "B",
+      "destino": "D01",
+      "distancia": 39.925,
+      "riesgo": 3.985,
+      "consumo": 12.465
+    },
+    {
+      "origen": "B",
+      "destino": "D02",
+      "distancia": 15.232,
+      "riesgo": 1.944,
+      "consumo": 6.225
+    },
+    {
+      "origen": "B",
+      "destino": "D03",
+      "distancia": 40.0,
+      "riesgo": 11.094,
+      "consumo": 16.064
+    },
+    {
+      "origen": "B",
+      "destino": "D04",
+      "distancia": 31.241,
+      "riesgo": 4.021,
+      "consumo": 11.493
+    },
+    {
+      "origen": "B",
+      "destino": "D05",
+      "distancia": 46.573,
+      "riesgo": 11.885,
+      "consumo": 15.89
+    },
+    {
+      "origen": "B",
+      "destino": "D08",
+      "distancia": 21.213,
+      "riesgo": 2.88,
+      "consumo": 8.182
+    },
+    {
+      "origen": "B",
+      "destino": "D09",
+      "distancia": 47.854,
+      "riesgo": 5.85,
+      "consumo": 17.078
+    },
+    {
+      "origen": "B",
+      "destino": "D10",
+      "distancia": 30.067,
+      "riesgo": 3.816,
+      "consumo": 11.99
+    },
+    {
+      "origen": "B",
+      "destino": "D12",
+      "distancia": 46.615,
+      "riesgo": 7.664,
+      "consumo": 14.532
+    },
+    {
+      "origen": "B",
+      "destino": "D13",
+      "distancia": 35.228,
+      "riesgo": 1.544,
+      "consumo": 13.284
+    },
+    {
+      "origen": "B",
+      "destino": "D14",
+      "distancia": 26.833,
+      "riesgo": 1.822,
+      "consumo": 10.205
+    },
+    {
+      "origen": "B",
+      "destino": "D16",
+      "distancia": 33.377,
+      "riesgo": 3.116,
+      "consumo": 12.14
+    },
+    {
+      "origen": "B",
+      "destino": "D17",
+      "distancia": 6.325,
+      "riesgo": 0.774,
+      "consumo": 2.394
+    },
+    {
+      "origen": "B",
+      "destino": "D18",
+      "distancia": 14.036,
+      "riesgo": 1.009,
+      "consumo": 4.899
+    },
+    {
+      "origen": "B",
+      "destino": "D19",
+      "distancia": 44.407,
+      "riesgo": 8.777,
+      "consumo": 14.706
+    },
+    {
+      "origen": "B",
+      "destino": "D20",
+      "distancia": 32.985,
+      "riesgo": 9.167,
+      "consumo": 13.819
+    },
+    {
+      "origen": "R1",
+      "destino": "B",
+      "distancia": 35.0,
+      "riesgo": 9.531,
+      "consumo": 14.412
+    },
+    {
+      "origen": "R1",
+      "destino": "R2",
+      "distancia": 49.497,
+      "riesgo": 13.163,
+      "consumo": 18.24
+    },
+    {
+      "origen": "R1",
+      "destino": "R3",
+      "distancia": 70.0,
+      "riesgo": 16.872,
+      "consumo": 24.41
+    },
+    {
+      "origen": "R1",
+      "destino": "R4",
+      "distancia": 49.497,
+      "riesgo": 2.762,
+      "consumo": 20.346
+    },
+    {
+      "origen": "R1",
+      "destino": "D01",
+      "distancia": 15.133,
+      "riesgo": 3.944,
+      "consumo": 5.008
+    },
+    {
+      "origen": "R1",
+      "destino": "D02",
+      "distancia": 49.366,
+      "riesgo": 6.422,
+      "consumo": 16.198
+    },
+    {
+      "origen": "R1",
+      "destino": "D03",
+      "distancia": 75.0,
+      "riesgo": 15.835,
+      "consumo": 24.019
+    },
+    {
+      "origen": "R1",
+      "destino": "D04",
+      "distancia": 22.825,
+      "riesgo": 5.369,
+      "consumo": 6.949
+    },
+    {
+      "origen": "R1",
+      "destino": "D05",
+      "distancia": 15.62,
+      "riesgo": 2.136,
+      "consumo": 6.152
+    },
+    {
+      "origen": "R1",
+      "destino": "D08",
+      "distancia": 52.202,
+      "riesgo": 8.178,
+      "consumo": 16.523
+    },
+    {
+      "origen": "R1",
+      "destino": "D09",
+      "distancia": 70.605,
+      "riesgo": 3.331,
+      "consumo": 26.948
+    },
+    {
+      "origen": "R1",
+      "destino": "D10",
+      "distancia": 44.598,
+      "riesgo": 2.594,
+      "consumo": 14.888
+    },
+    {
+      "origen": "R1",
+      "destino": "D12",
+      "distancia": 80.05,
+      "riesgo": 14.77,
+      "consumo": 26.983
+    },
+    {
+      "origen": "R1",
+      "destino": "D13",
+      "distancia": 4.0,
+      "riesgo": 0.195,
+      "consumo": 1.582
+    },
+    {
+      "origen": "R1",
+      "destino": "D14",
+      "distancia": 60.208,
+      "riesgo": 12.854,
+      "consumo": 22.485
+    },
+    {
+      "origen": "R1",
+      "destino": "D15",
+      "distancia": 75.452,
+      "riesgo": 4.832,
+      "consumo": 27.024
+    },
+    {
+      "origen": "R1",
+      "destino": "D16",
+      "distancia": 68.184,
+      "riesgo": 18.505,
+      "consumo": 24.641
+    },
+    {
+      "origen": "R1",
+      "destino": "D17",
+      "distancia": 29.069,
+      "riesgo": 2.939,
+      "consumo": 11.989
+    },
+    {
+      "origen": "R1",
+      "destino": "D18",
+      "distancia": 38.626,
+      "riesgo": 4.762,
+      "consumo": 14.013
+    },
+    {
+      "origen": "R1",
+      "destino": "D19",
+      "distancia": 10.817,
+      "riesgo": 0.859,
+      "consumo": 4.364
+    },
+    {
+      "origen": "R1",
+      "destino": "D20",
+      "distancia": 41.869,
+      "riesgo": 8.538,
+      "consumo": 15.228
+    },
+    {
+      "origen": "R2",
+      "destino": "B",
+      "distancia": 35.0,
+      "riesgo": 5.545,
+      "consumo": 11.928
+    },
+    {
+      "origen": "R2",
+      "destino": "R1",
+      "distancia": 49.497,
+      "riesgo": 7.44,
+      "consumo": 17.888
+    },
+    {
+      "origen": "R2",
+      "destino": "R3",
+      "distancia": 49.497,
+      "riesgo": 2.212,
+      "consumo": 19.083
+    },
+    {
+      "origen": "R2",
+      "destino": "R4",
+      "distancia": 70.0,
+      "riesgo": 15.47,
+      "consumo": 21.237
+    },
+    {
+      "origen": "R2",
+      "destino": "D02",
+      "distancia": 32.202,
+      "riesgo": 2.335,
+      "consumo": 12.415
+    },
+    {
+      "origen": "R2",
+      "destino": "D03",
+      "distancia": 53.151,
+      "riesgo": 6.54,
+      "consumo": 16.846
+    },
+    {
+      "origen": "R2",
+      "destino": "D04",
+      "distancia": 60.008,
+      "riesgo": 12.45,
+      "consumo": 25.08
+    },
+    {
+      "origen": "R2",
+      "destino": "D07",
+      "distancia": 30.806,
+      "riesgo": 3.847,
+      "consumo": 11.429
+    },
+    {
+      "origen": "R2",
+      "destino": "D08",
+      "distancia": 52.202,
+      "riesgo": 8.977,
+      "consumo": 19.146
+    },
+    {
+      "origen": "R2",
+      "destino": "D09",
+      "distancia": 22.472,
+      "riesgo": 4.115,
+      "consumo": 9.206
+    },
+    {
+      "origen": "R2",
+      "destino": "D10",
+      "distancia": 65.031,
+      "riesgo": 16.053,
+      "consumo": 26.437
+    },
+    {
+      "origen": "R2",
+      "destino": "D13",
+      "distancia": 46.755,
+      "riesgo": 9.597,
+      "consumo": 18.3
+    },
+    {
+      "origen": "R2",
+      "destino": "D14",
+      "distancia": 52.773,
+      "riesgo": 11.686,
+      "consumo": 20.529
+    },
+    {
+      "origen": "R2",
+      "destino": "D15",
+      "distancia": 28.16,
+      "riesgo": 5.758,
+      "consumo": 11.012
+    },
+    {
+      "origen": "R2",
+      "destino": "D16",
+      "distancia": 51.856,
+      "riesgo": 2.802,
+      "consumo": 16.61
+    },
+    {
+      "origen": "R2",
+      "destino": "D17",
+      "distancia": 33.541,
+      "riesgo": 6.583,
+      "consumo": 11.766
+    },
+    {
+      "origen": "R2",
+      "destino": "D18",
+      "distancia": 49.01,
+      "riesgo": 4.658,
+      "consumo": 18.504
+    },
+    {
+      "origen": "R2",
+      "destino": "D20",
+      "distancia": 67.476,
+      "riesgo": 5.972,
+      "consumo": 26.37
+    },
+    {
+      "origen": "R3",
+      "destino": "B",
+      "distancia": 35.0,
+      "riesgo": 4.074,
+      "consumo": 14.348
+    },
+    {
+      "origen": "R3",
+      "destino": "R1",
+      "distancia": 70.0,
+      "riesgo": 8.1,
+      "consumo": 29.1
+    },
+    {
+      "origen": "R3",
+      "destino": "R2",
+      "distancia": 49.497,
+      "riesgo": 5.873,
+      "consumo": 19.498
+    },
+    {
+      "origen": "R3",
+      "destino": "R4",
+      "distancia": 49.497,
+      "riesgo": 3.605,
+      "consumo": 17.838
+    },
+    {
+      "origen": "R3",
+      "destino": "D01",
+      "distancia": 73.546,
+      "riesgo": 9.246,
+      "consumo": 29.671
+    },
+    {
+      "origen": "R3",
+      "destino": "D02",
+      "distancia": 21.84,
+      "riesgo": 4.608,
+      "consumo": 8.048
+    },
+    {
+      "origen": "R3",
+      "destino": "D03",
+      "distancia": 5.0,
+      "riesgo": 0.336,
+      "consumo": 1.814
+    },
+    {
+      "origen": "R3",
+      "destino": "D04",
+      "distancia": 62.298,
+      "riesgo": 6.063,
+      "consumo": 19.448
+    },
+    {
+      "origen": "R3",
+      "destino": "D05",
+      "distancia": 80.895,
+      "riesgo": 16.886,
+      "consumo": 29.568
+    },
+    {
+      "origen": "R3",
+      "destino": "D06",
+      "distancia": 24.021,
+      "riesgo": 6.722,
+      "consumo": 9.636
+    },
+    {
+      "origen": "R3",
+      "destino": "D07",
+      "distancia": 77.389,
+      "riesgo": 3.905,
+      "consumo": 31.979
+    },
+    {
+      "origen": "R3",
+      "destino": "D08",
+      "distancia": 25.0,
+      "riesgo": 4.181,
+      "consumo": 10.474
+    },
+    {
+      "origen": "R3",
+      "destino": "D10",
+      "distancia": 47.634,
+      "riesgo": 5.425,
+      "consumo": 16.967
+    },
+    {
+      "origen": "R3",
+      "destino": "D11",
+      "distancia": 25.08,
+      "riesgo": 5.185,
+      "consumo": 8.292
+    },
+    {
+      "origen": "R3",
+      "destino": "D12",
+      "distancia": 19.698,
+      "riesgo": 2.708,
+      "consumo": 6.704
+    },
+    {
+      "origen": "R3",
+      "destino": "D13",
+      "distancia": 70.114,
+      "riesgo": 8.521,
+      "consumo": 25.584
+    },
+    {
+      "origen": "R3",
+      "destino": "D14",
+      "distancia": 16.279,
+      "riesgo": 2.607,
+      "consumo": 6.61
+    },
+    {
+      "origen": "R3",
+      "destino": "D16",
+      "distancia": 5.385,
+      "riesgo": 0.534,
+      "consumo": 1.771
+    },
+    {
+      "origen": "R3",
+      "destino": "D17",
+      "distancia": 41.049,
+      "riesgo": 4.492,
+      "consumo": 12.336
+    },
+    {
+      "origen": "R3",
+      "destino": "D18",
+      "distancia": 36.77,
+      "riesgo": 4.378,
+      "consumo": 12.566
+    },
+    {
+      "origen": "R3",
+      "destino": "D19",
+      "distancia": 79.228,
+      "riesgo": 4.956,
+      "consumo": 28.69
+    },
+    {
+      "origen": "R3",
+      "destino": "D20",
+      "distancia": 53.6,
+      "riesgo": 3.267,
+      "consumo": 21.192
+    },
+    {
+      "origen": "R4",
+      "destino": "B",
+      "distancia": 35.0,
+      "riesgo": 9.315,
+      "consumo": 13.055
+    },
+    {
+      "origen": "R4",
+      "destino": "R1",
+      "distancia": 49.497,
+      "riesgo": 4.365,
+      "consumo": 15.755
+    },
+    {
+      "origen": "R4",
+      "destino": "R2",
+      "distancia": 70.0,
+      "riesgo": 3.836,
+      "consumo": 22.543
+    },
+    {
+      "origen": "R4",
+      "destino": "R3",
+      "distancia": 49.497,
+      "riesgo": 12.065,
+      "consumo": 19.393
+    },
+    {
+      "origen": "R4",
+      "destino": "D01",
+      "distancia": 62.201,
+      "riesgo": 15.345,
+      "consumo": 21.396
+    },
+    {
+      "origen": "R4",
+      "destino": "D02",
+      "distancia": 43.324,
+      "riesgo": 7.512,
+      "consumo": 16.71
+    },
+    {
+      "origen": "R4",
+      "destino": "D03",
+      "distancia": 53.151,
+      "riesgo": 10.541,
+      "consumo": 20.073
+    },
+    {
+      "origen": "R4",
+      "destino": "D04",
+      "distancia": 28.302,
+      "riesgo": 1.337,
+      "consumo": 11.872
+    },
+    {
+      "origen": "R4",
+      "destino": "D05",
+      "distancia": 65.069,
+      "riesgo": 11.625,
+      "consumo": 21.722
+    },
+    {
+      "origen": "R4",
+      "destino": "D08",
+      "distancia": 25.0,
+      "riesgo": 2.956,
+      "consumo": 9.785
+    },
+    {
+      "origen": "R4",
+      "destino": "D09",
+      "distancia": 80.777,
+      "riesgo": 21.167,
+      "consumo": 24.596
+    },
+    {
+      "origen": "R4",
+      "destino": "D10",
+      "distancia": 5.385,
+      "riesgo": 0.493,
+      "consumo": 1.648
+    },
+    {
+      "origen": "R4",
+      "destino": "D12",
+      "distancia": 68.25,
+      "riesgo": 13.313,
+      "consumo": 25.425
+    },
+    {
+      "origen": "R4",
+      "destino": "D13",
+      "distancia": 52.402,
+      "riesgo": 9.891,
+      "consumo": 16.915
+    },
+    {
+      "origen": "R4",
+      "destino": "D14",
+      "distancia": 33.242,
+      "riesgo": 4.655,
+      "consumo": 13.481
+    },
+    {
+      "origen": "R4",
+      "destino": "D16",
+      "distancia": 44.598,
+      "riesgo": 5.261,
+      "consumo": 14.457
+    },
+    {
+      "origen": "R4",
+      "destino": "D17",
+      "distancia": 37.483,
+      "riesgo": 3.406,
+      "consumo": 14.843
+    },
+    {
+      "origen": "R4",
+      "destino": "D18",
+      "distancia": 21.024,
+      "riesgo": 2.037,
+      "consumo": 8.091
+    },
+    {
+      "origen": "R4",
+      "destino": "D19",
+      "distancia": 60.141,
+      "riesgo": 11.247,
+      "consumo": 23.962
+    },
+    {
+      "origen": "R4",
+      "destino": "D20",
+      "distancia": 8.544,
+      "riesgo": 0.467,
+      "consumo": 2.871
+    },
+    {
+      "origen": "D01",
+      "destino": "B",
+      "distancia": 39.925,
+      "riesgo": 10.772,
+      "consumo": 14.363
+    },
+    {
+      "origen": "D01",
+      "destino": "R1",
+      "distancia": 15.133,
+      "riesgo": 0.917,
+      "consumo": 4.744
+    },
+    {
+      "origen": "D01",
+      "destino": "R3",
+      "distancia": 73.546,
+      "riesgo": 6.22,
+      "consumo": 27.889
+    },
+    {
+      "origen": "D01",
+      "destino": "R4",
+      "distancia": 62.201,
+      "riesgo": 7.28,
+      "consumo": 19.385
+    },
+    {
+      "origen": "D01",
+      "destino": "D02",
+      "distancia": 51.788,
+      "riesgo": 5.336,
+      "consumo": 20.506
+    },
+    {
+      "origen": "D01",
+      "destino": "D03",
+      "distancia": 78.447,
+      "riesgo": 16.698,
+      "consumo": 28.05
+    },
+    {
+      "origen": "D01",
+      "destino": "D04",
+      "distancia": 37.336,
+      "riesgo": 3.877,
+      "consumo": 11.636
+    },
+    {
+      "origen": "D01",
+      "destino": "D05",
+      "distancia": 8.544,
+      "riesgo": 0.57,
+      "consumo": 3.468
+    },
+    {
+      "origen": "D01",
+      "destino": "D08",
+      "distancia": 60.033,
+      "riesgo": 11.23,
+      "consumo": 18.089
+    },
+    {
+      "origen": "D01",
+      "destino": "D10",
+      "distancia": 57.009,
+      "riesgo": 12.967,
+      "consumo": 23.564
+    },
+    {
+      "origen": "D01",
+      "destino": "D12",
+      "distancia": 80.056,
+      "riesgo": 10.824,
+      "consumo": 32.586
+    },
+    {
+      "origen": "D01",
+      "destino": "D13",
+      "distancia": 11.18,
+      "riesgo": 1.331,
+      "consumo": 3.818
+    },
+    {
+      "origen": "D01",
+      "destino": "D14",
+      "distancia": 66.708,
+      "riesgo": 9.23,
+      "consumo": 24.113
+    },
+    {
+      "origen": "D01",
+      "destino": "D16",
+      "distancia": 72.801,
+      "riesgo": 9.519,
+      "consumo": 23.903
+    },
+    {
+      "origen": "D01",
+      "destino": "D17",
+      "distancia": 33.615,
+      "riesgo": 2.012,
+      "consumo": 11.281
+    },
+    {
+      "origen": "D01",
+      "destino": "D18",
+      "distancia": 47.802,
+      "riesgo": 8.428,
+      "consumo": 19.303
+    },
+    {
+      "origen": "D01",
+      "destino": "D19",
+      "distancia": 11.402,
+      "riesgo": 2.376,
+      "consumo": 4.119
+    },
+    {
+      "origen": "D01",
+      "destino": "D20",
+      "distancia": 55.227,
+      "riesgo": 7.602,
+      "consumo": 17.622
+    },
+    {
+      "origen": "D02",
+      "destino": "B",
+      "distancia": 15.232,
+      "riesgo": 3.145,
+      "consumo": 6.023
+    },
+    {
+      "origen": "D02",
+      "destino": "R1",
+      "distancia": 49.366,
+      "riesgo": 6.144,
+      "consumo": 19.255
+    },
+    {
+      "origen": "D02",
+      "destino": "R2",
+      "distancia": 32.202,
+      "riesgo": 7.792,
+      "consumo": 11.023
+    },
+    {
+      "origen": "D02",
+      "destino": "R3",
+      "distancia": 21.84,
+      "riesgo": 0.906,
+      "consumo": 8.739
+    },
+    {
+      "origen": "D02",
+      "destino": "R4",
+      "distancia": 43.324,
+      "riesgo": 7.06,
+      "consumo": 13.387
+    },
+    {
+      "origen": "D02",
+      "destino": "D01",
+      "distancia": 51.788,
+      "riesgo": 9.615,
+      "consumo": 19.446
+    },
+    {
+      "origen": "D02",
+      "destino": "D03",
+      "distancia": 26.683,
+      "riesgo": 5.052,
+      "consumo": 10.087
+    },
+    {
+      "origen": "D02",
+      "destino": "D04",
+      "distancia": 46.043,
+      "riesgo": 7.867,
+      "consumo": 14.046
+    },
+    {
+      "origen": "D02",
+      "destino": "D05",
+      "distancia": 59.304,
+      "riesgo": 15.093,
+      "consumo": 22.487
+    },
+    {
+      "origen": "D02",
+      "destino": "D08",
+      "distancia": 21.024,
+      "riesgo": 5.189,
+      "consumo": 7.611
+    },
+    {
+      "origen": "D02",
+      "destino": "D09",
+      "distancia": 37.656,
+      "riesgo": 7.663,
+      "consumo": 13.435
+    },
+    {
+      "origen": "D02",
+      "destino": "D10",
+      "distancia": 39.395,
+      "riesgo": 8.646,
+      "consumo": 12.245
+    },
+    {
+      "origen": "D02",
+      "destino": "D12",
+      "distancia": 31.385,
+      "riesgo": 3.71,
+      "consumo": 12.326
+    },
+    {
+      "origen": "D02",
+      "destino": "D13",
+      "distancia": 49.041,
+      "riesgo": 6.137,
+      "consumo": 17.808
+    },
+    {
+      "origen": "D02",
+      "destino": "D14",
+      "distancia": 20.591,
+      "riesgo": 2.566,
+      "consumo": 8.083
+    },
+    {
+      "origen": "D02",
+      "destino": "D16",
+      "distancia": 21.954,
+      "riesgo": 1.504,
+      "consumo": 7.364
+    },
+    {
+      "origen": "D02",
+      "destino": "D17",
+      "distancia": 20.396,
+      "riesgo": 1.128,
+      "consumo": 6.291
+    },
+    {
+      "origen": "D02",
+      "destino": "D18",
+      "distancia": 23.854,
+      "riesgo": 3.222,
+      "consumo": 9.855
+    },
+    {
+      "origen": "D02",
+      "destino": "D19",
+      "distancia": 58.0,
+      "riesgo": 4.62,
+      "consumo": 21.692
+    },
+    {
+      "origen": "D02",
+      "destino": "D20",
+      "distancia": 43.909,
+      "riesgo": 9.598,
+      "consumo": 16.896
+    },
+    {
+      "origen": "D03",
+      "destino": "B",
+      "distancia": 40.0,
+      "riesgo": 1.984,
+      "consumo": 12.126
+    },
+    {
+      "origen": "D03",
+      "destino": "R1",
+      "distancia": 75.0,
+      "riesgo": 16.1,
+      "consumo": 24.522
+    },
+    {
+      "origen": "D03",
+      "destino": "R2",
+      "distancia": 53.151,
+      "riesgo": 12.07,
+      "consumo": 20.104
+    },
+    {
+      "origen": "D03",
+      "destino": "R3",
+      "distancia": 5.0,
+      "riesgo": 1.365,
+      "consumo": 1.736
+    },
+    {
+      "origen": "D03",
+      "destino": "R4",
+      "distancia": 53.151,
+      "riesgo": 12.344,
+      "consumo": 16.934
+    },
+    {
+      "origen": "D03",
+      "destino": "D01",
+      "distancia": 78.447,
+      "riesgo": 8.154,
+      "consumo": 27.095
+    },
+    {
+      "origen": "D03",
+      "destino": "D02",
+      "distancia": 26.683,
+      "riesgo": 3.431,
+      "consumo": 9.742
+    },
+    {
+      "origen": "D03",
+      "destino": "D04",
+      "distancia": 67.052,
+      "riesgo": 7.207,
+      "consumo": 21.102
+    },
+    {
+      "origen": "D03",
+      "destino": "D05",
+      "distancia": 85.843,
+      "riesgo": 13.196,
+      "consumo": 30.821
+    },
+    {
+      "origen": "D03",
+      "destino": "D06",
+      "distancia": 24.331,
+      "riesgo": 5.747,
+      "consumo": 8.969
+    },
+    {
+      "origen": "D03",
+      "destino": "D07",
+      "distancia": 81.633,
+      "riesgo": 12.276,
+      "consumo": 26.661
+    },
+    {
+      "origen": "D03",
+      "destino": "D08",
+      "distancia": 29.155,
+      "riesgo": 6.256,
+      "consumo": 11.837
+    },
+    {
+      "origen": "D03",
+      "destino": "D10",
+      "distancia": 51.614,
+      "riesgo": 2.849,
+      "consumo": 17.232
+    },
+    {
+      "origen": "D03",
+      "destino": "D11",
+      "distancia": 25.179,
+      "riesgo": 5.514,
+      "consumo": 8.296
+    },
+    {
+      "origen": "D03",
+      "destino": "D12",
+      "distancia": 18.248,
+      "riesgo": 1.036,
+      "consumo": 5.986
+    },
+    {
+      "origen": "D03",
+      "destino": "D13",
+      "distancia": 75.107,
+      "riesgo": 20.655,
+      "consumo": 23.871
+    },
+    {
+      "origen": "D03",
+      "destino": "D14",
+      "distancia": 20.0,
+      "riesgo": 1.302,
+      "consumo": 7.635
+    },
+    {
+      "origen": "D03",
+      "destino": "D16",
+      "distancia": 8.602,
+      "riesgo": 0.654,
+      "consumo": 3.427
+    },
+    {
+      "origen": "D03",
+      "destino": "D17",
+      "distancia": 46.043,
+      "riesgo": 4.884,
+      "consumo": 16.438
+    },
+    {
+      "origen": "D03",
+      "destino": "D18",
+      "distancia": 41.437,
+      "riesgo": 6.644,
+      "consumo": 16.905
+    },
+    {
+      "origen": "D03",
+      "destino": "D19",
+      "distancia": 84.214,
+      "riesgo": 22.184,
+      "consumo": 27.464
+    },
+    {
+      "origen": "D03",
+      "destino": "D20",
+      "distancia": 57.689,
+      "riesgo": 6.375,
+      "consumo": 17.958
+    },
+    {
+      "origen": "D04",
+      "destino": "B",
+      "distancia": 31.241,
+      "riesgo": 2.398,
+      "consumo": 12.578
+    },
+    {
+      "origen": "D04",
+      "destino": "R1",
+      "distancia": 22.825,
+      "riesgo": 2.263,
+      "consumo": 8.297
+    },
+    {
+      "origen": "D04",
+      "destino": "R2",
+      "distancia": 60.008,
+      "riesgo": 10.389,
+      "consumo": 20.104
+    },
+    {
+      "origen": "D04",
+      "destino": "R3",
+      "distancia": 62.298,
+      "riesgo": 3.462,
+      "consumo": 18.718
+    },
+    {
+      "origen": "D04",
+      "destino": "R4",
+      "distancia": 28.302,
+      "riesgo": 2.838,
+      "consumo": 11.447
+    },
+    {
+      "origen": "D04",
+      "destino": "D01",
+      "distancia": 37.336,
+      "riesgo": 3.526,
+      "consumo": 12.473
+    },
+    {
+      "origen": "D04",
+      "destino": "D02",
+      "distancia": 46.043,
+      "riesgo": 12.194,
+      "consumo": 18.853
+    },
+    {
+      "origen": "D04",
+      "destino": "D03",
+      "distancia": 67.052,
+      "riesgo": 3.855,
+      "consumo": 26.256
+    },
+    {
+      "origen": "D04",
+      "destino": "D05",
+      "distancia": 38.275,
+      "riesgo": 5.516,
+      "consumo": 13.482
+    },
+    {
+      "origen": "D04",
+      "destino": "D08",
+      "distancia": 39.319,
+      "riesgo": 9.35,
+      "consumo": 11.833
+    },
+    {
+      "origen": "D04",
+      "destino": "D09",
+      "distancia": 77.421,
+      "riesgo": 12.954,
+      "consumo": 31.365
+    },
+    {
+      "origen": "D04",
+      "destino": "D10",
+      "distancia": 24.166,
+      "riesgo": 6.57,
+      "consumo": 9.548
+    },
+    {
+      "origen": "D04",
+      "destino": "D12",
+      "distancia": 77.026,
+      "riesgo": 12.335,
+      "consumo": 25.683
+    },
+    {
+      "origen": "D04",
+      "destino": "D13",
+      "distancia": 26.401,
+      "riesgo": 7.159,
+      "consumo": 7.929
+    },
+    {
+      "origen": "D04",
+      "destino": "D14",
+      "distancia": 48.662,
+      "riesgo": 3.228,
+      "consumo": 16.263
+    },
+    {
+      "origen": "D04",
+      "destino": "D16",
+      "distancia": 58.941,
+      "riesgo": 16.042,
+      "consumo": 20.48
+    },
+    {
+      "origen": "D04",
+      "destino": "D17",
+      "distancia": 28.425,
+      "riesgo": 7.144,
+      "consumo": 8.795
+    },
+    {
+      "origen": "D04",
+      "destino": "D18",
+      "distancia": 25.71,
+      "riesgo": 2.777,
+      "consumo": 8.557
+    },
+    {
+      "origen": "D04",
+      "destino": "D19",
+      "distancia": 32.802,
+      "riesgo": 1.369,
+      "consumo": 12.908
+    },
+    {
+      "origen": "D04",
+      "destino": "D20",
+      "distancia": 20.0,
+      "riesgo": 4.575,
+      "consumo": 7.488
+    },
+    {
+      "origen": "D05",
+      "destino": "B",
+      "distancia": 46.573,
+      "riesgo": 5.549,
+      "consumo": 17.614
+    },
+    {
+      "origen": "D05",
+      "destino": "R1",
+      "distancia": 15.62,
+      "riesgo": 3.342,
+      "consumo": 5.24
+    },
+    {
+      "origen": "D05",
+      "destino": "R3",
+      "distancia": 80.895,
+      "riesgo": 11.93,
+      "consumo": 24.31
+    },
+    {
+      "origen": "D05",
+      "destino": "R4",
+      "distancia": 65.069,
+      "riesgo": 16.884,
+      "consumo": 19.763
+    },
+    {
+      "origen": "D05",
+      "destino": "D01",
+      "distancia": 8.544,
+      "riesgo": 0.714,
+      "consumo": 3.477
+    },
+    {
+      "origen": "D05",
+      "destino": "D02",
+      "distancia": 59.304,
+      "riesgo": 3.0,
+      "consumo": 19.08
+    },
+    {
+      "origen": "D05",
+      "destino": "D03",
+      "distancia": 85.843,
+      "riesgo": 12.241,
+      "consumo": 36.043
+    },
+    {
+      "origen": "D05",
+      "destino": "D04",
+      "distancia": 38.275,
+      "riesgo": 9.7,
+      "consumo": 12.454
+    },
+    {
+      "origen": "D05",
+      "destino": "D08",
+      "distancia": 65.795,
+      "riesgo": 13.211,
+      "consumo": 21.606
+    },
+    {
+      "origen": "D05",
+      "destino": "D10",
+      "distancia": 60.108,
+      "riesgo": 8.186,
+      "consumo": 24.254
+    },
+    {
+      "origen": "D05",
+      "destino": "D12",
+      "distancia": 88.204,
+      "riesgo": 7.853,
+      "consumo": 29.198
+    },
+    {
+      "origen": "D05",
+      "destino": "D13",
+      "distancia": 12.806,
+      "riesgo": 3.295,
+      "consumo": 4.173
+    },
+    {
+      "origen": "D05",
+      "destino": "D14",
+      "distancia": 73.055,
+      "riesgo": 4.443,
+      "consumo": 26.541
+    },
+    {
+      "origen": "D05",
+      "destino": "D16",
+      "distancia": 79.831,
+      "riesgo": 9.542,
+      "consumo": 27.394
+    },
+    {
+      "origen": "D05",
+      "destino": "D17",
+      "distancia": 40.262,
+      "riesgo": 3.874,
+      "consumo": 15.401
+    },
+    {
+      "origen": "D05",
+      "destino": "D18",
+      "distancia": 52.839,
+      "riesgo": 14.327,
+      "consumo": 16.993
+    },
+    {
+      "origen": "D05",
+      "destino": "D19",
+      "distancia": 6.083,
+      "riesgo": 0.5,
+      "consumo": 1.877
+    },
+    {
+      "origen": "D05",
+      "destino": "D20",
+      "distancia": 57.489,
+      "riesgo": 9.812,
+      "consumo": 17.754
+    },
+    {
+      "origen": "D06",
+      "destino": "R3",
+      "distancia": 24.021,
+      "riesgo": 1.904,
+      "consumo": 9.517
+    },
+    {
+      "origen": "D06",
+      "destino": "D03",
+      "distancia": 24.331,
+      "riesgo": 6.177,
+      "consumo": 8.76
+    },
+    {
+      "origen": "D06",
+      "destino": "D11",
+      "distancia": 1.414,
+      "riesgo": 0.367,
+      "consumo": 0.466
+    },
+    {
+      "origen": "D06",
+      "destino": "D12",
+      "distancia": 9.22,
+      "riesgo": 1.874,
+      "consumo": 3.559
+    },
+    {
+      "origen": "D06",
+      "destino": "D16",
+      "distancia": 29.155,
+      "riesgo": 5.414,
+      "consumo": 9.938
+    },
+    {
+      "origen": "D07",
+      "destino": "R2",
+      "distancia": 30.806,
+      "riesgo": 2.463,
+      "consumo": 9.904
+    },
+    {
+      "origen": "D07",
+      "destino": "R3",
+      "distancia": 77.389,
+      "riesgo": 17.64,
+      "consumo": 29.77
+    },
+    {
+      "origen": "D07",
+      "destino": "D03",
+      "distancia": 81.633,
+      "riesgo": 14.127,
+      "consumo": 32.03
+    },
+    {
+      "origen": "D07",
+      "destino": "D09",
+      "distancia": 51.01,
+      "riesgo": 2.707,
+      "consumo": 20.362
+    },
+    {
+      "origen": "D07",
+      "destino": "D15",
+      "distancia": 57.009,
+      "riesgo": 11.056,
+      "consumo": 21.786
+    },
+    {
+      "origen": "D08",
+      "destino": "B",
+      "distancia": 21.213,
+      "riesgo": 1.936,
+      "consumo": 8.756
+    },
+    {
+      "origen": "D08",
+      "destino": "R1",
+      "distancia": 52.202,
+      "riesgo": 5.772,
+      "consumo": 17.796
+    },
+    {
+      "origen": "D08",
+      "destino": "R2",
+      "distancia": 52.202,
+      "riesgo": 14.606,
+      "consumo": 19.065
+    },
+    {
+      "origen": "D08",
+      "destino": "R3",
+      "distancia": 25.0,
+      "riesgo": 5.236,
+      "consumo": 9.923
+    },
+    {
+      "origen": "D08",
+      "destino": "R4",
+      "distancia": 25.0,
+      "riesgo": 6.09,
+      "consumo": 9.01
+    },
+    {
+      "origen": "D08",
+      "destino": "D01",
+      "distancia": 60.033,
+      "riesgo": 4.969,
+      "consumo": 21.999
+    },
+    {
+      "origen": "D08",
+      "destino": "D02",
+      "distancia": 21.024,
+      "riesgo": 1.844,
+      "consumo": 7.592
+    },
+    {
+      "origen": "D08",
+      "destino": "D03",
+      "distancia": 29.155,
+      "riesgo": 2.055,
+      "consumo": 12.214
+    },
+    {
+      "origen": "D08",
+      "destino": "D04",
+      "distancia": 39.319,
+      "riesgo": 5.435,
+      "consumo": 15.226
+    },
+    {
+      "origen": "D08",
+      "destino": "D05",
+      "distancia": 65.795,
+      "riesgo": 12.642,
+      "consumo": 22.938
+    },
+    {
+      "origen": "D08",
+      "destino": "D10",
+      "distancia": 22.672,
+      "riesgo": 2.928,
+      "consumo": 6.813
+    },
+    {
+      "origen": "D08",
+      "destino": "D12",
+      "distancia": 43.278,
+      "riesgo": 10.621,
+      "consumo": 13.284
+    },
+    {
+      "origen": "D08",
+      "destino": "D13",
+      "distancia": 53.488,
+      "riesgo": 4.881,
+      "consumo": 19.348
+    },
+    {
+      "origen": "D08",
+      "destino": "D14",
+      "distancia": 9.487,
+      "riesgo": 0.944,
+      "consumo": 3.674
+    },
+    {
+      "origen": "D08",
+      "destino": "D16",
+      "distancia": 20.591,
+      "riesgo": 5.141,
+      "consumo": 7.4
+    },
+    {
+      "origen": "D08",
+      "destino": "D17",
+      "distancia": 27.019,
+      "riesgo": 7.409,
+      "consumo": 8.756
+    },
+    {
+      "origen": "D08",
+      "destino": "D18",
+      "distancia": 14.036,
+      "riesgo": 2.79,
+      "consumo": 5.894
+    },
+    {
+      "origen": "D08",
+      "destino": "D19",
+      "distancia": 62.626,
+      "riesgo": 3.557,
+      "consumo": 24.046
+    },
+    {
+      "origen": "D08",
+      "destino": "D20",
+      "distancia": 28.601,
+      "riesgo": 5.471,
+      "consumo": 11.255
+    },
+    {
+      "origen": "D09",
+      "destino": "B",
+      "distancia": 47.854,
+      "riesgo": 9.338,
+      "consumo": 19.29
+    },
+    {
+      "origen": "D09",
+      "destino": "R1",
+      "distancia": 70.605,
+      "riesgo": 7.814,
+      "consumo": 26.066
+    },
+    {
+      "origen": "D09",
+      "destino": "R2",
+      "distancia": 22.472,
+      "riesgo": 1.006,
+      "consumo": 6.788
+    },
+    {
+      "origen": "D09",
+      "destino": "R4",
+      "distancia": 80.777,
+      "riesgo": 17.735,
+      "consumo": 27.52
+    },
+    {
+      "origen": "D09",
+      "destino": "D02",
+      "distancia": 37.656,
+      "riesgo": 7.957,
+      "consumo": 11.835
+    },
+    {
+      "origen": "D09",
+      "destino": "D04",
+      "distancia": 77.421,
+      "riesgo": 14.965,
+      "consumo": 32.38
+    },
+    {
+      "origen": "D09",
+      "destino": "D07",
+      "distancia": 51.01,
+      "riesgo": 13.427,
+      "consumo": 19.279
+    },
+    {
+      "origen": "D09",
+      "destino": "D10",
+      "distancia": 76.538,
+      "riesgo": 3.618,
+      "consumo": 27.21
+    },
+    {
+      "origen": "D09",
+      "destino": "D13",
+      "distancia": 68.242,
+      "riesgo": 13.925,
+      "consumo": 24.669
+    },
+    {
+      "origen": "D09",
+      "destino": "D15",
+      "distancia": 6.0,
+      "riesgo": 1.356,
+      "consumo": 2.066
+    },
+    {
+      "origen": "D09",
+      "destino": "D17",
+      "distancia": 49.092,
+      "riesgo": 11.305,
+      "consumo": 19.054
+    },
+    {
+      "origen": "D09",
+      "destino": "D18",
+      "distancia": 60.407,
+      "riesgo": 11.973,
+      "consumo": 20.531
+    },
+    {
+      "origen": "D09",
+      "destino": "D19",
+      "distancia": 74.793,
+      "riesgo": 12.666,
+      "consumo": 27.242
+    },
+    {
+      "origen": "D09",
+      "destino": "D20",
+      "distancia": 80.411,
+      "riesgo": 5.871,
+      "consumo": 26.153
+    },
+    {
+      "origen": "D10",
+      "destino": "B",
+      "distancia": 30.067,
+      "riesgo": 6.115,
+      "consumo": 9.881
+    },
+    {
+      "origen": "D10",
+      "destino": "R1",
+      "distancia": 44.598,
+      "riesgo": 12.219,
+      "consumo": 13.714
+    },
+    {
+      "origen": "D10",
+      "destino": "R2",
+      "distancia": 65.031,
+      "riesgo": 4.806,
+      "consumo": 21.643
+    },
+    {
+      "origen": "D10",
+      "destino": "R3",
+      "distancia": 47.634,
+      "riesgo": 2.469,
+      "consumo": 15.082
+    },
+    {
+      "origen": "D10",
+      "destino": "R4",
+      "distancia": 5.385,
+      "riesgo": 0.583,
+      "consumo": 2.228
+    },
+    {
+      "origen": "D10",
+      "destino": "D01",
+      "distancia": 57.009,
+      "riesgo": 7.284,
+      "consumo": 20.77
+    },
+    {
+      "origen": "D10",
+      "destino": "D02",
+      "distancia": 39.395,
+      "riesgo": 2.399,
+      "consumo": 13.543
+    },
+    {
+      "origen": "D10",
+      "destino": "D03",
+      "distancia": 51.614,
+      "riesgo": 13.252,
+      "consumo": 21.041
+    },
+    {
+      "origen": "D10",
+      "destino": "D04",
+      "distancia": 24.166,
+      "riesgo": 3.668,
+      "consumo": 9.464
+    },
+    {
+      "origen": "D10",
+      "destino": "D05",
+      "distancia": 60.108,
+      "riesgo": 14.563,
+      "consumo": 20.825
+    },
+    {
+      "origen": "D10",
+      "destino": "D08",
+      "distancia": 22.672,
+      "riesgo": 2.681,
+      "consumo": 9.254
+    },
+    {
+      "origen": "D10",
+      "destino": "D09",
+      "distancia": 76.538,
+      "riesgo": 7.575,
+      "consumo": 30.166
+    },
+    {
+      "origen": "D10",
+      "destino": "D12",
+      "distancia": 65.795,
+      "riesgo": 7.013,
+      "consumo": 27.564
+    },
+    {
+      "origen": "D10",
+      "destino": "D13",
+      "distancia": 47.381,
+      "riesgo": 13.034,
+      "consumo": 16.19
+    },
+    {
+      "origen": "D10",
+      "destino": "D14",
+      "distancia": 31.623,
+      "riesgo": 2.065,
+      "consumo": 13.271
+    },
+    {
+      "origen": "D10",
+      "destino": "D16",
+      "distancia": 43.012,
+      "riesgo": 7.878,
+      "consumo": 17.308
+    },
+    {
+      "origen": "D10",
+      "destino": "D17",
+      "distancia": 32.249,
+      "riesgo": 4.089,
+      "consumo": 12.139
+    },
+    {
+      "origen": "D10",
+      "destino": "D18",
+      "distancia": 16.279,
+      "riesgo": 1.32,
+      "consumo": 5.333
+    },
+    {
+      "origen": "D10",
+      "destino": "D19",
+      "distancia": 55.317,
+      "riesgo": 12.523,
+      "consumo": 17.946
+    },
+    {
+      "origen": "D10",
+      "destino": "D20",
+      "distancia": 6.325,
+      "riesgo": 0.612,
+      "consumo": 2.432
+    },
+    {
+      "origen": "D11",
+      "destino": "R3",
+      "distancia": 25.08,
+      "riesgo": 2.39,
+      "consumo": 10.285
+    },
+    {
+      "origen": "D11",
+      "destino": "D03",
+      "distancia": 25.179,
+      "riesgo": 6.754,
+      "consumo": 9.407
+    },
+    {
+      "origen": "D11",
+      "destino": "D06",
+      "distancia": 1.414,
+      "riesgo": 0.335,
+      "consumo": 0.57
+    },
+    {
+      "origen": "D11",
+      "destino": "D12",
+      "distancia": 9.22,
+      "riesgo": 0.632,
+      "consumo": 3.184
+    },
+    {
+      "origen": "D11",
+      "destino": "D14",
+      "distancia": 39.217,
+      "riesgo": 6.046,
+      "consumo": 15.707
+    },
+    {
+      "origen": "D11",
+      "destino": "D16",
+      "distancia": 30.265,
+      "riesgo": 2.002,
+      "consumo": 12.291
+    },
+    {
+      "origen": "D12",
+      "destino": "B",
+      "distancia": 46.615,
+      "riesgo": 6.917,
+      "consumo": 18.426
+    },
+    {
+      "origen": "D12",
+      "destino": "R1",
+      "distancia": 80.05,
+      "riesgo": 7.938,
+      "consumo": 26.186
+    },
+    {
+      "origen": "D12",
+      "destino": "R3",
+      "distancia": 19.698,
+      "riesgo": 1.655,
+      "consumo": 6.335
+    },
+    {
+      "origen": "D12",
+      "destino": "R4",
+      "distancia": 68.25,
+      "riesgo": 15.878,
+      "consumo": 22.154
+    },
+    {
+      "origen": "D12",
+      "destino": "D01",
+      "distancia": 80.056,
+      "riesgo": 7.914,
+      "consumo": 28.145
+    },
+    {
+      "origen": "D12",
+      "destino": "D02",
+      "distancia": 31.385,
+      "riesgo": 1.703,
+      "consumo": 11.037
+    },
+    {
+      "origen": "D12",
+      "destino": "D03",
+      "distancia": 18.248,
+      "riesgo": 3.453,
+      "consumo": 6.907
+    },
+    {
+      "origen": "D12",
+      "destino": "D04",
+      "distancia": 77.026,
+      "riesgo": 16.482,
+      "consumo": 24.212
+    },
+    {
+      "origen": "D12",
+      "destino": "D05",
+      "distancia": 88.204,
+      "riesgo": 6.628,
+      "consumo": 30.541
+    },
+    {
+      "origen": "D12",
+      "destino": "D06",
+      "distancia": 9.22,
+      "riesgo": 1.161,
+      "consumo": 3.731
+    },
+    {
+      "origen": "D12",
+      "destino": "D08",
+      "distancia": 43.278,
+      "riesgo": 3.642,
+      "consumo": 15.656
+    },
+    {
+      "origen": "D12",
+      "destino": "D10",
+      "distancia": 65.795,
+      "riesgo": 4.174,
+      "consumo": 24.37
+    },
+    {
+      "origen": "D12",
+      "destino": "D11",
+      "distancia": 9.22,
+      "riesgo": 1.489,
+      "consumo": 3.399
+    },
+    {
+      "origen": "D12",
+      "destino": "D13",
+      "distancia": 79.246,
+      "riesgo": 8.691,
+      "consumo": 31.828
+    },
+    {
+      "origen": "D12",
+      "destino": "D14",
+      "distancia": 35.511,
+      "riesgo": 6.219,
+      "consumo": 14.1
+    },
+    {
+      "origen": "D12",
+      "destino": "D16",
+      "distancia": 25.08,
+      "riesgo": 3.537,
+      "consumo": 9.521
+    },
+    {
+      "origen": "D12",
+      "destino": "D17",
+      "distancia": 51.546,
+      "riesgo": 6.641,
+      "consumo": 16.13
+    },
+    {
+      "origen": "D12",
+      "destino": "D18",
+      "distancia": 52.802,
+      "riesgo": 8.823,
+      "consumo": 16.335
+    },
+    {
+      "origen": "D12",
+      "destino": "D19",
+      "distancia": 87.824,
+      "riesgo": 16.783,
+      "consumo": 31.801
+    },
+    {
+      "origen": "D12",
+      "destino": "D20",
+      "distancia": 71.421,
+      "riesgo": 19.14,
+      "consumo": 21.658
+    },
+    {
+      "origen": "D13",
+      "destino": "B",
+      "distancia": 35.228,
+      "riesgo": 8.195,
+      "consumo": 13.201
+    },
+    {
+      "origen": "D13",
+      "destino": "R1",
+      "distancia": 4.0,
+      "riesgo": 0.405,
+      "consumo": 1.394
+    },
+    {
+      "origen": "D13",
+      "destino": "R2",
+      "distancia": 46.755,
+      "riesgo": 12.736,
+      "consumo": 17.308
+    },
+    {
+      "origen": "D13",
+      "destino": "R3",
+      "distancia": 70.114,
+      "riesgo": 14.05,
+      "consumo": 24.709
+    },
+    {
+      "origen": "D13",
+      "destino": "R4",
+      "distancia": 52.402,
+      "riesgo": 14.273,
+      "consumo": 20.938
+    },
+    {
+      "origen": "D13",
+      "destino": "D01",
+      "distancia": 11.18,
+      "riesgo": 1.17,
+      "consumo": 3.598
+    },
+    {
+      "origen": "D13",
+      "destino": "D02",
+      "distancia": 49.041,
+      "riesgo": 6.163,
+      "consumo": 17.579
+    },
+    {
+      "origen": "D13",
+      "destino": "D03",
+      "distancia": 75.107,
+      "riesgo": 11.825,
+      "consumo": 28.848
+    },
+    {
+      "origen": "D13",
+      "destino": "D04",
+      "distancia": 26.401,
+      "riesgo": 3.037,
+      "consumo": 8.802
+    },
+    {
+      "origen": "D13",
+      "destino": "D05",
+      "distancia": 12.806,
+      "riesgo": 2.418,
+      "consumo": 4.195
+    },
+    {
+      "origen": "D13",
+      "destino": "D08",
+      "distancia": 53.488,
+      "riesgo": 14.109,
+      "consumo": 18.141
+    },
+    {
+      "origen": "D13",
+      "destino": "D09",
+      "distancia": 68.242,
+      "riesgo": 6.291,
+      "consumo": 26.165
+    },
+    {
+      "origen": "D13",
+      "destino": "D10",
+      "distancia": 47.381,
+      "riesgo": 8.249,
+      "consumo": 19.393
+    },
+    {
+      "origen": "D13",
+      "destino": "D12",
+      "distancia": 79.246,
+      "riesgo": 18.467,
+      "consumo": 31.041
+    },
+    {
+      "origen": "D13",
+      "destino": "D14",
+      "distancia": 61.131,
+      "riesgo": 13.809,
+      "consumo": 24.277
+    },
+    {
+      "origen": "D13",
+      "destino": "D15",
+      "distancia": 73.246,
+      "riesgo": 7.928,
+      "consumo": 22.816
+    },
+    {
+      "origen": "D13",
+      "destino": "D16",
+      "distancia": 68.593,
+      "riesgo": 2.844,
+      "consumo": 22.956
+    },
+    {
+      "origen": "D13",
+      "destino": "D17",
+      "distancia": 29.069,
+      "riesgo": 7.687,
+      "consumo": 11.663
+    },
+    {
+      "origen": "D13",
+      "destino": "D18",
+      "distancia": 40.249,
+      "riesgo": 9.54,
+      "consumo": 13.135
+    },
+    {
+      "origen": "D13",
+      "destino": "D19",
+      "distancia": 9.22,
+      "riesgo": 0.722,
+      "consumo": 3.121
+    },
+    {
+      "origen": "D13",
+      "destino": "D20",
+      "distancia": 45.0,
+      "riesgo": 2.556,
+      "consumo": 14.05
+    },
+    {
+      "origen": "D14",
+      "destino": "B",
+      "distancia": 26.833,
+      "riesgo": 6.227,
+      "consumo": 9.675
+    },
+    {
+      "origen": "D14",
+      "destino": "R1",
+      "distancia": 60.208,
+      "riesgo": 9.557,
+      "consumo": 20.737
+    },
+    {
+      "origen": "D14",
+      "destino": "R2",
+      "distancia": 52.773,
+      "riesgo": 2.882,
+      "consumo": 16.679
+    },
+    {
+      "origen": "D14",
+      "destino": "R3",
+      "distancia": 16.279,
+      "riesgo": 4.031,
+      "consumo": 6.328
+    },
+    {
+      "origen": "D14",
+      "destino": "R4",
+      "distancia": 33.242,
+      "riesgo": 3.117,
+      "consumo": 13.661
+    },
+    {
+      "origen": "D14",
+      "destino": "D01",
+      "distancia": 66.708,
+      "riesgo": 15.969,
+      "consumo": 23.867
+    },
+    {
+      "origen": "D14",
+      "destino": "D02",
+      "distancia": 20.591,
+      "riesgo": 5.572,
+      "consumo": 7.106
+    },
+    {
+      "origen": "D14",
+      "destino": "D03",
+      "distancia": 20.0,
+      "riesgo": 3.439,
+      "consumo": 6.772
+    },
+    {
+      "origen": "D14",
+      "destino": "D04",
+      "distancia": 48.662,
+      "riesgo": 4.854,
+      "consumo": 17.151
+    },
+    {
+      "origen": "D14",
+      "destino": "D05",
+      "distancia": 73.055,
+      "riesgo": 5.527,
+      "consumo": 23.147
+    },
+    {
+      "origen": "D14",
+      "destino": "D08",
+      "distancia": 9.487,
+      "riesgo": 2.168,
+      "consumo": 3.702
+    },
+    {
+      "origen": "D14",
+      "destino": "D10",
+      "distancia": 31.623,
+      "riesgo": 4.87,
+      "consumo": 11.446
+    },
+    {
+      "origen": "D14",
+      "destino": "D11",
+      "distancia": 39.217,
+      "riesgo": 2.064,
+      "consumo": 12.297
+    },
+    {
+      "origen": "D14",
+      "destino": "D12",
+      "distancia": 35.511,
+      "riesgo": 1.784,
+      "consumo": 10.751
+    },
+    {
+      "origen": "D14",
+      "destino": "D13",
+      "distancia": 61.131,
+      "riesgo": 12.087,
+      "consumo": 20.016
+    },
+    {
+      "origen": "D14",
+      "destino": "D16",
+      "distancia": 11.402,
+      "riesgo": 2.929,
+      "consumo": 4.578
+    },
+    {
+      "origen": "D14",
+      "destino": "D17",
+      "distancia": 33.106,
+      "riesgo": 2.439,
+      "consumo": 12.132
+    },
+    {
+      "origen": "D14",
+      "destino": "D18",
+      "distancia": 23.087,
+      "riesgo": 5.47,
+      "consumo": 7.257
+    },
+    {
+      "origen": "D14",
+      "destino": "D19",
+      "distancia": 70.342,
+      "riesgo": 4.778,
+      "consumo": 28.426
+    },
+    {
+      "origen": "D14",
+      "destino": "D20",
+      "distancia": 37.736,
+      "riesgo": 8.823,
+      "consumo": 12.187
+    },
+    {
+      "origen": "D15",
+      "destino": "R1",
+      "distancia": 75.452,
+      "riesgo": 14.175,
+      "consumo": 26.011
+    },
+    {
+      "origen": "D15",
+      "destino": "R2",
+      "distancia": 28.16,
+      "riesgo": 7.69,
+      "consumo": 10.566
+    },
+    {
+      "origen": "D15",
+      "destino": "D07",
+      "distancia": 57.009,
+      "riesgo": 10.831,
+      "consumo": 17.573
+    },
+    {
+      "origen": "D15",
+      "destino": "D09",
+      "distancia": 6.0,
+      "riesgo": 0.814,
+      "consumo": 2.458
+    },
+    {
+      "origen": "D15",
+      "destino": "D13",
+      "distancia": 73.246,
+      "riesgo": 16.002,
+      "consumo": 28.747
+    },
+    {
+      "origen": "D15",
+      "destino": "D19",
+      "distancia": 80.062,
+      "riesgo": 8.998,
+      "consumo": 32.762
+    },
+    {
+      "origen": "D16",
+      "destino": "B",
+      "distancia": 33.377,
+      "riesgo": 5.834,
+      "consumo": 11.189
+    },
+    {
+      "origen": "D16",
+      "destino": "R1",
+      "distancia": 68.184,
+      "riesgo": 10.204,
+      "consumo": 23.835
+    },
+    {
+      "origen": "D16",
+      "destino": "R2",
+      "distancia": 51.856,
+      "riesgo": 9.809,
+      "consumo": 16.919
+    },
+    {
+      "origen": "D16",
+      "destino": "R3",
+      "distancia": 5.385,
+      "riesgo": 1.076,
+      "consumo": 1.792
+    },
+    {
+      "origen": "D16",
+      "destino": "R4",
+      "distancia": 44.598,
+      "riesgo": 6.008,
+      "consumo": 14.55
+    },
+    {
+      "origen": "D16",
+      "destino": "D01",
+      "distancia": 72.801,
+      "riesgo": 7.439,
+      "consumo": 29.86
+    },
+    {
+      "origen": "D16",
+      "destino": "D02",
+      "distancia": 21.954,
+      "riesgo": 3.95,
+      "consumo": 8.909
+    },
+    {
+      "origen": "D16",
+      "destino": "D03",
+      "distancia": 8.602,
+      "riesgo": 1.721,
+      "consumo": 2.706
+    },
+    {
+      "origen": "D16",
+      "destino": "D04",
+      "distancia": 58.941,
+      "riesgo": 4.975,
+      "consumo": 19.609
+    },
+    {
+      "origen": "D16",
+      "destino": "D05",
+      "distancia": 79.831,
+      "riesgo": 8.126,
+      "consumo": 29.738
+    },
+    {
+      "origen": "D16",
+      "destino": "D06",
+      "distancia": 29.155,
+      "riesgo": 3.707,
+      "consumo": 10.132
+    },
+    {
+      "origen": "D16",
+      "destino": "D08",
+      "distancia": 20.591,
+      "riesgo": 1.602,
+      "consumo": 7.003
+    },
+    {
+      "origen": "D16",
+      "destino": "D10",
+      "distancia": 43.012,
+      "riesgo": 9.302,
+      "consumo": 17.454
+    },
+    {
+      "origen": "D16",
+      "destino": "D11",
+      "distancia": 30.265,
+      "riesgo": 2.599,
+      "consumo": 9.561
+    },
+    {
+      "origen": "D16",
+      "destino": "D12",
+      "distancia": 25.08,
+      "riesgo": 6.844,
+      "consumo": 9.497
+    },
+    {
+      "origen": "D16",
+      "destino": "D13",
+      "distancia": 68.593,
+      "riesgo": 2.817,
+      "consumo": 24.455
+    },
+    {
+      "origen": "D16",
+      "destino": "D14",
+      "distancia": 11.402,
+      "riesgo": 0.983,
+      "consumo": 4.706
+    },
+    {
+      "origen": "D16",
+      "destino": "D17",
+      "distancia": 39.623,
+      "riesgo": 9.862,
+      "consumo": 16.117
+    },
+    {
+      "origen": "D16",
+      "destino": "D18",
+      "distancia": 33.242,
+      "riesgo": 3.36,
+      "consumo": 10.757
+    },
+    {
+      "origen": "D16",
+      "destino": "D19",
+      "distancia": 77.782,
+      "riesgo": 5.56,
+      "consumo": 29.837
+    },
+    {
+      "origen": "D16",
+      "destino": "D20",
+      "distancia": 49.092,
+      "riesgo": 4.775,
+      "consumo": 15.84
+    },
+    {
+      "origen": "D17",
+      "destino": "B",
+      "distancia": 6.325,
+      "riesgo": 0.5,
+      "consumo": 2.321
+    },
+    {
+      "origen": "D17",
+      "destino": "R1",
+      "distancia": 29.069,
+      "riesgo": 1.622,
+      "consumo": 8.988
+    },
+    {
+      "origen": "D17",
+      "destino": "R2",
+      "distancia": 33.541,
+      "riesgo": 3.631,
+      "consumo": 13.991
+    },
+    {
+      "origen": "D17",
+      "destino": "R3",
+      "distancia": 41.049,
+      "riesgo": 3.491,
+      "consumo": 16.492
+    },
+    {
+      "origen": "D17",
+      "destino": "R4",
+      "distancia": 37.483,
+      "riesgo": 7.214,
+      "consumo": 11.476
+    },
+    {
+      "origen": "D17",
+      "destino": "D01",
+      "distancia": 33.615,
+      "riesgo": 8.88,
+      "consumo": 11.299
+    },
+    {
+      "origen": "D17",
+      "destino": "D02",
+      "distancia": 20.396,
+      "riesgo": 5.42,
+      "consumo": 6.346
+    },
+    {
+      "origen": "D17",
+      "destino": "D03",
+      "distancia": 46.043,
+      "riesgo": 2.116,
+      "consumo": 15.424
+    },
+    {
+      "origen": "D17",
+      "destino": "D04",
+      "distancia": 28.425,
+      "riesgo": 6.944,
+      "consumo": 8.616
+    },
+    {
+      "origen": "D17",
+      "destino": "D05",
+      "distancia": 40.262,
+      "riesgo": 8.044,
+      "consumo": 15.019
+    },
+    {
+      "origen": "D17",
+      "destino": "D08",
+      "distancia": 27.019,
+      "riesgo": 2.568,
+      "consumo": 10.64
+    },
+    {
+      "origen": "D17",
+      "destino": "D09",
+      "distancia": 49.092,
+      "riesgo": 13.161,
+      "consumo": 16.945
+    },
+    {
+      "origen": "D17",
+      "destino": "D10",
+      "distancia": 32.249,
+      "riesgo": 3.022,
+      "consumo": 13.139
+    },
+    {
+      "origen": "D17",
+      "destino": "D12",
+      "distancia": 51.546,
+      "riesgo": 11.424,
+      "consumo": 19.827
+    },
+    {
+      "origen": "D17",
+      "destino": "D13",
+      "distancia": 29.069,
+      "riesgo": 6.819,
+      "consumo": 10.465
+    },
+    {
+      "origen": "D17",
+      "destino": "D14",
+      "distancia": 33.106,
+      "riesgo": 6.675,
+      "consumo": 12.611
+    },
+    {
+      "origen": "D17",
+      "destino": "D16",
+      "distancia": 39.623,
+      "riesgo": 8.082,
+      "consumo": 15.642
+    },
+    {
+      "origen": "D17",
+      "destino": "D18",
+      "distancia": 17.464,
+      "riesgo": 3.122,
+      "consumo": 7.284
+    },
+    {
+      "origen": "D17",
+      "destino": "D19",
+      "distancia": 38.21,
+      "riesgo": 9.474,
+      "consumo": 11.508
+    },
+    {
+      "origen": "D17",
+      "destino": "D20",
+      "distancia": 34.059,
+      "riesgo": 2.504,
+      "consumo": 10.296
+    },
+    {
+      "origen": "D18",
+      "destino": "B",
+      "distancia": 14.036,
+      "riesgo": 3.089,
+      "consumo": 5.551
+    },
+    {
+      "origen": "D18",
+      "destino": "R1",
+      "distancia": 38.626,
+      "riesgo": 9.453,
+      "consumo": 12.892
+    },
+    {
+      "origen": "D18",
+      "destino": "R2",
+      "distancia": 49.01,
+      "riesgo": 12.618,
+      "consumo": 15.137
+    },
+    {
+      "origen": "D18",
+      "destino": "R3",
+      "distancia": 36.77,
+      "riesgo": 2.623,
+      "consumo": 13.02
+    },
+    {
+      "origen": "D18",
+      "destino": "R4",
+      "distancia": 21.024,
+      "riesgo": 4.907,
+      "consumo": 8.533
+    },
+    {
+      "origen": "D18",
+      "destino": "D01",
+      "distancia": 47.802,
+      "riesgo": 10.495,
+      "consumo": 14.696
+    },
+    {
+      "origen": "D18",
+      "destino": "D02",
+      "distancia": 23.854,
+      "riesgo": 4.959,
+      "consumo": 8.842
+    },
+    {
+      "origen": "D18",
+      "destino": "D03",
+      "distancia": 41.437,
+      "riesgo": 8.547,
+      "consumo": 16.982
+    },
+    {
+      "origen": "D18",
+      "destino": "D04",
+      "distancia": 25.71,
+      "riesgo": 3.43,
+      "consumo": 9.358
+    },
+    {
+      "origen": "D18",
+      "destino": "D05",
+      "distancia": 52.839,
+      "riesgo": 8.358,
+      "consumo": 20.834
+    },
+    {
+      "origen": "D18",
+      "destino": "D08",
+      "distancia": 14.036,
+      "riesgo": 3.593,
+      "consumo": 5.273
+    },
+    {
+      "origen": "D18",
+      "destino": "D09",
+      "distancia": 60.407,
+      "riesgo": 9.975,
+      "consumo": 21.292
+    },
+    {
+      "origen": "D18",
+      "destino": "D10",
+      "distancia": 16.279,
+      "riesgo": 3.271,
+      "consumo": 6.808
+    },
+    {
+      "origen": "D18",
+      "destino": "D12",
+      "distancia": 52.802,
+      "riesgo": 2.635,
+      "consumo": 18.193
+    },
+    {
+      "origen": "D18",
+      "destino": "D13",
+      "distancia": 40.249,
+      "riesgo": 7.889,
+      "consumo": 13.729
+    },
+    {
+      "origen": "D18",
+      "destino": "D14",
+      "distancia": 23.087,
+      "riesgo": 2.015,
+      "consumo": 9.469
+    },
+    {
+      "origen": "D18",
+      "destino": "D16",
+      "distancia": 33.242,
+      "riesgo": 2.094,
+      "consumo": 12.894
+    },
+    {
+      "origen": "D18",
+      "destino": "D17",
+      "distancia": 17.464,
+      "riesgo": 3.402,
+      "consumo": 6.506
+    },
+    {
+      "origen": "D18",
+      "destino": "D19",
+      "distancia": 49.244,
+      "riesgo": 8.985,
+      "consumo": 20.666
+    },
+    {
+      "origen": "D18",
+      "destino": "D20",
+      "distancia": 20.125,
+      "riesgo": 1.025,
+      "consumo": 7.663
+    },
+    {
+      "origen": "D19",
+      "destino": "B",
+      "distancia": 44.407,
+      "riesgo": 11.589,
+      "consumo": 14.037
+    },
+    {
+      "origen": "D19",
+      "destino": "R1",
+      "distancia": 10.817,
+      "riesgo": 1.825,
+      "consumo": 3.45
+    },
+    {
+      "origen": "D19",
+      "destino": "R3",
+      "distancia": 79.228,
+      "riesgo": 20.916,
+      "consumo": 25.579
+    },
+    {
+      "origen": "D19",
+      "destino": "R4",
+      "distancia": 60.141,
+      "riesgo": 15.277,
+      "consumo": 22.324
+    },
+    {
+      "origen": "D19",
+      "destino": "D01",
+      "distancia": 11.402,
+      "riesgo": 1.084,
+      "consumo": 4.298
+    },
+    {
+      "origen": "D19",
+      "destino": "D02",
+      "distancia": 58.0,
+      "riesgo": 7.51,
+      "consumo": 20.284
+    },
+    {
+      "origen": "D19",
+      "destino": "D03",
+      "distancia": 84.214,
+      "riesgo": 14.522,
+      "consumo": 32.494
+    },
+    {
+      "origen": "D19",
+      "destino": "D04",
+      "distancia": 32.802,
+      "riesgo": 4.451,
+      "consumo": 10.566
+    },
+    {
+      "origen": "D19",
+      "destino": "D05",
+      "distancia": 6.083,
+      "riesgo": 1.662,
+      "consumo": 2.106
+    },
+    {
+      "origen": "D19",
+      "destino": "D08",
+      "distancia": 62.626,
+      "riesgo": 14.29,
+      "consumo": 25.969
+    },
+    {
+      "origen": "D19",
+      "destino": "D09",
+      "distancia": 74.793,
+      "riesgo": 19.508,
+      "consumo": 29.685
+    },
+    {
+      "origen": "D19",
+      "destino": "D10",
+      "distancia": 55.317,
+      "riesgo": 9.285,
+      "consumo": 20.49
+    },
+    {
+      "origen": "D19",
+      "destino": "D12",
+      "distancia": 87.824,
+      "riesgo": 20.549,
+      "consumo": 33.452
+    },
+    {
+      "origen": "D19",
+      "destino": "D13",
+      "distancia": 9.22,
+      "riesgo": 1.968,
+      "consumo": 3.023
+    },
+    {
+      "origen": "D19",
+      "destino": "D14",
+      "distancia": 70.342,
+      "riesgo": 16.723,
+      "consumo": 25.597
+    },
+    {
+      "origen": "D19",
+      "destino": "D15",
+      "distancia": 80.062,
+      "riesgo": 5.164,
+      "consumo": 27.22
+    },
+    {
+      "origen": "D19",
+      "destino": "D16",
+      "distancia": 77.782,
+      "riesgo": 21.282,
+      "consumo": 31.573
+    },
+    {
+      "origen": "D19",
+      "destino": "D17",
+      "distancia": 38.21,
+      "riesgo": 7.956,
+      "consumo": 12.209
+    },
+    {
+      "origen": "D19",
+      "destino": "D18",
+      "distancia": 49.244,
+      "riesgo": 13.663,
+      "consumo": 16.138
+    },
+    {
+      "origen": "D19",
+      "destino": "D20",
+      "distancia": 52.345,
+      "riesgo": 13.179,
+      "consumo": 18.691
+    },
+    {
+      "origen": "D20",
+      "destino": "B",
+      "distancia": 32.985,
+      "riesgo": 7.508,
+      "consumo": 11.694
+    },
+    {
+      "origen": "D20",
+      "destino": "R1",
+      "distancia": 41.869,
+      "riesgo": 8.977,
+      "consumo": 13.98
+    },
+    {
+      "origen": "D20",
+      "destino": "R2",
+      "distancia": 67.476,
+      "riesgo": 10.52,
+      "consumo": 25.19
+    },
+    {
+      "origen": "D20",
+      "destino": "R3",
+      "distancia": 53.6,
+      "riesgo": 10.257,
+      "consumo": 21.283
+    },
+    {
+      "origen": "D20",
+      "destino": "R4",
+      "distancia": 8.544,
+      "riesgo": 1.993,
+      "consumo": 2.694
+    },
+    {
+      "origen": "D20",
+      "destino": "D01",
+      "distancia": 55.227,
+      "riesgo": 14.396,
+      "consumo": 22.7
+    },
+    {
+      "origen": "D20",
+      "destino": "D02",
+      "distancia": 43.909,
+      "riesgo": 6.473,
+      "consumo": 15.964
+    },
+    {
+      "origen": "D20",
+      "destino": "D03",
+      "distancia": 57.689,
+      "riesgo": 15.764,
+      "consumo": 19.331
+    },
+    {
+      "origen": "D20",
+      "destino": "D04",
+      "distancia": 20.0,
+      "riesgo": 1.335,
+      "consumo": 7.25
+    },
+    {
+      "origen": "D20",
+      "destino": "D05",
+      "distancia": 57.489,
+      "riesgo": 9.247,
+      "consumo": 18.266
+    },
+    {
+      "origen": "D20",
+      "destino": "D08",
+      "distancia": 28.601,
+      "riesgo": 2.482,
+      "consumo": 11.019
+    },
+    {
+      "origen": "D20",
+      "destino": "D09",
+      "distancia": 80.411,
+      "riesgo": 14.61,
+      "consumo": 26.679
+    },
+    {
+      "origen": "D20",
+      "destino": "D10",
+      "distancia": 6.325,
+      "riesgo": 0.763,
+      "consumo": 2.341
+    },
+    {
+      "origen": "D20",
+      "destino": "D12",
+      "distancia": 71.421,
+      "riesgo": 9.384,
+      "consumo": 26.289
+    },
+    {
+      "origen": "D20",
+      "destino": "D13",
+      "distancia": 45.0,
+      "riesgo": 2.055,
+      "consumo": 14.166
+    },
+    {
+      "origen": "D20",
+      "destino": "D14",
+      "distancia": 37.736,
+      "riesgo": 6.294,
+      "consumo": 12.44
+    },
+    {
+      "origen": "D20",
+      "destino": "D16",
+      "distancia": 49.092,
+      "riesgo": 3.954,
+      "consumo": 19.98
+    },
+    {
+      "origen": "D20",
+      "destino": "D17",
+      "distancia": 34.059,
+      "riesgo": 5.574,
+      "consumo": 12.589
+    },
+    {
+      "origen": "D20",
+      "destino": "D18",
+      "distancia": 20.125,
+      "riesgo": 5.451,
+      "consumo": 8.409
+    },
+    {
+      "origen": "D20",
+      "destino": "D19",
+      "distancia": 52.345,
+      "riesgo": 12.095,
+      "consumo": 19.42
+    }
+  ],
+  "zonas_restringidas": [
+    {
+      "id": "Z1",
+      "vertices": [
+        [
+          15,
+          15
+        ],
+        [
+          30,
+          15
+        ],
+        [
+          30,
+          30
+        ],
+        [
+          15,
+          30
+        ]
+      ]
+    },
+    {
+      "id": "Z2",
+      "vertices": [
+        [
+          70,
+          70
+        ],
+        [
+          85,
+          70
+        ],
+        [
+          85,
+          85
+        ],
+        [
+          70,
+          85
+        ]
+      ]
+    },
+    {
+      "id": "Z3",
+      "vertices": [
+        [
+          70,
+          15
+        ],
+        [
+          85,
+          15
+        ],
+        [
+          85,
+          30
+        ],
+        [
+          70,
+          30
+        ]
+      ]
+    }
+  ]
+}
